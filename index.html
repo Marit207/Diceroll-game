@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diceroll game</title>
+    <link rel="stylesheet" href="style.css" />
+    <header>
+      <div class="welcome-container">
+        <h2 class="welcome">Welcome to the diceroll game</h2>
+        <img src="dice-logo.jpg" class="image" />
+        <button class="reset">play again</button>
+      </div>
+
+      <h3 class="winning-condition">
+        The first person with 50 points wins the game
+      </h3>
+    </header>
+  </head>
+  <body>
+    <div class="win">
+      <p>player 1 wins!</p>
+    </div>
+    <div class="playerfield-container">
+      <div class="player-container">
+        <div class="player1">player 1</div>
+        <div class="player2">player 2</div>
+      </div>
+    </div>
+    <div class="dice-container">
+      <div class="df dice-field1">
+        <div class="dice-field1"></div>
+        <img src="six.png" class="dice dice1" />
+      </div>
+      <div class="df dice-field2">
+        <img src="six.png" class="dice dice2" />
+      </div>
+    </div>
+    <div class="score-container">
+      <div class="score1">
+        <p>score: 0</p>
+      </div>
+      <div class="score2">
+        <p>score: 0</p>
+      </div>
+    </div>
+    <div class="btn-container">
+      <button class="btn btn-player1">roll dice</button>
+      <button class="btn btn-player2">roll dice</button>
+    </div>
+    <script src="Diceroll game.js"></script>
+  </body>
+</html>
